@@ -1,0 +1,37 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.main-container {
+    width: 500px;
+}
+
+.input {
+    margin-top: 15px;
+}
+
+.input input {
+    font-size: 18px;
+    padding: 8px;
+    width: 180px;
+}
+
+.input button {
+    font-size: 18px;
+    padding: 8px 15px;
+    margin-left: 5px;
+    background: blue;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#result {
+    font-size: 22px;
+    font-weight: bold;
+}
